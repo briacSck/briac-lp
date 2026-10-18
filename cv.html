@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV · Briac Sockalingum</title>
+  <meta name="description" content="CV of Briac Sockalingum: economist and builder. Country Launcher, Europe at Corgi (YC S24), co-founder of YIELD, research on the microeconomics of artificial agents. UC Berkeley, Sciences Po.">
+  <link rel="canonical" href="https://briacsck.github.io/briac-lp/cv.html">
+
+  <link rel="preconnect" href="https://api.fontshare.com">
+  <link href="https://api.fontshare.com/v2/css?f[]=zodiak@400,500,700&display=swap" rel="stylesheet">
+  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@300,400,500,700&display=swap" rel="stylesheet">
+
+  <script>
+    (function() {
+      var stored;
+      try { stored = localStorage.getItem('theme'); } catch(e) {}
+      var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      document.documentElement.setAttribute('data-theme', stored || (prefersDark ? 'dark' : 'light'));
+    })();
+  </script>
+
+  <style>
+    /* ─── Reset ─────────────────────────────────────────── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    /* ─── Tokens (same as index.html) ────────────────────── */
+    :root {
+      --font-display: 'Zodiak', 'Georgia', serif;
+      --font-body:    'Satoshi', 'Inter', sans-serif;
+
+      --text-xs:   0.75rem;
+      --text-sm:   0.8125rem;
+      --text-base: 0.9375rem;
+      --text-lg:   1.125rem;
+      --text-xl:   1.375rem;
+      --text-2xl:  2rem;
+
+      --nav-height: 52px;
+    }
+    [data-theme="dark"] {
+      --color-bg:           #141412;
+      --color-text:         #e8e6e1;
+      --color-text-muted:   #9a9894;
+      --color-text-faint:   #787471;
+      --color-divider:      #262421;
+      --color-accent:       #7ea8d8;
+      --color-accent-hover: #a8c4e8;
+    }
+    [data-theme="light"] {
+      --color-bg:           #f8f7f3;
+      --color-text:         #1a1916;
+      --color-text-muted:   #6b6963;
+      --color-text-faint:   #767270;
+      --color-divider:      #dddbd6;
+      --color-accent:       #2c4a7c;
+      --color-accent-hover: #1a2f52;
+    }
+
+    /* ─── Base ───────────────────────────────────────────── */
+    html {
+      background-color: var(--color-bg);
+      color: var(--color-text);
+      font-family: var(--font-body);
+      font-size: var(--text-base);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    body { background-color: var(--color-bg); min-height: 100vh; }
+    a { color: var(--color-accent); text-decoration: none; }
+    a:hover { color: var(--color-accent-hover); }
+    a:focus-visible, button:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
+
+    .container { max-width: 760px; margin: 0 auto; padding: 0 1.5rem; }
+
+    /* ─── Header ─────────────────────────────────────────── */
+    header {
+      position: sticky; top: 0; z-index: 10;
+      background-color: var(--color-bg);
+      border-bottom: 1px solid var(--color-divider);
+    }
+    nav {
+      height: var(--nav-height);
+      display: flex; align-items: center; justify-content: space-between;
+    }
+    .wordmark { font-family: var(--font-display); font-weight: 500; color: var(--color-text); }
+    .nav-links { display: flex; align-items: center; gap: 1.25rem; font-size: var(--text-sm); }
+    .nav-link { color: var(--color-text-muted); }
+    .nav-link:hover, .nav-link[aria-current="page"] { color: var(--color-text); }
+    #theme-toggle {
+      background: none; border: none; cursor: pointer;
+      color: var(--color-text-muted);
+      display: flex; align-items: center; justify-content: center;
+      width: 44px; height: 44px; margin-right: -14px; border-radius: 4px;
+    }
+    #theme-toggle:hover { color: var(--color-text); }
+    #theme-toggle svg { width: 16px; height: 16px; }
+    .icon-sun, .icon-moon { display: none; }
+    [data-theme="dark"]  .icon-moon { display: block; }
+    [data-theme="light"] .icon-sun  { display: block; }
+
+    /* ─── CV ─────────────────────────────────────────────── */
+    main { padding: 4.5rem 0 4rem; }
+    h1 { font-family: var(--font-display); font-weight: 500; font-size: var(--text-2xl); line-height: 1.2; }
+    .updated { font-size: var(--text-sm); color: var(--color-text-faint); margin-top: 0.25rem; }
+    .contact { font-size: var(--text-sm); color: var(--color-text-muted); margin-top: 0.75rem; }
+    .contact a { color: var(--color-text-muted); border-bottom: 1px solid var(--color-divider); }
+    .contact a:hover { color: var(--color-text); }
+
+    section { margin-top: 2.25rem; }
+    h2 {
+      font-family: var(--font-display); font-weight: 500; font-size: var(--text-lg);
+      padding-bottom: 0.35rem; margin-bottom: 0.9rem;
+      border-bottom: 1px solid var(--color-divider);
+    }
+    .summary { color: var(--color-text); }
+
+    .entry { margin-bottom: 1.1rem; }
+    .entry-head { display: flex; justify-content: space-between; gap: 1.5rem; align-items: baseline; }
+    .entry-title { font-weight: 500; }
+    .entry-title .org { font-weight: 400; color: var(--color-text-muted); }
+    .entry-when {
+      flex-shrink: 0; text-align: right;
+      font-size: var(--text-sm); color: var(--color-text-muted);
+      font-variant-numeric: tabular-nums;
+    }
+    .entry-meta { font-size: var(--text-sm); color: var(--color-text-muted); }
+    .entry ul { margin: 0.3rem 0 0 1.1rem; }
+    .entry li { margin-bottom: 0.15rem; }
+    .entry p { margin-top: 0.2rem; }
+
+    .lines { list-style: none; }
+    .lines li { margin-bottom: 0.35rem; }
+    .label { font-weight: 500; }
+
+    footer { border-top: 1px solid var(--color-divider); padding: 1.5rem 0; font-size: var(--text-sm); color: var(--color-text-faint); }
+
+    @media (max-width: 600px) {
+      .entry-head { flex-direction: column; gap: 0; }
+      .entry-when { text-align: left; }
+      .nav-links .nav-link.optional { display: none; }
+    }
+
+    /* ─── Print (A4, used to build cv.pdf) ───────────────── */
+    @page { size: A4; margin: 14mm 17mm; }
+    @media print {
+      :root, [data-theme="dark"], [data-theme="light"] {
+        --color-bg: #ffffff;
+        --color-text: #111111;
+        --color-text-muted: #4a4a48;
+        --color-text-faint: #5a5a58;
+        --color-divider: #cfcdc8;
+        --color-accent: #1f3c6e;
+      }
+      html { font-size: 10pt; line-height: 1.33; }
+      header, footer, .no-print { display: none !important; }
+      main { padding: 0; }
+      .container { max-width: none; padding: 0; }
+      h1 { font-size: 22pt; }
+      section { margin-top: 0.9rem; }
+      h2 { font-size: 12.5pt; margin-bottom: 0.5rem; break-after: avoid; }
+      .entry { margin-bottom: 0.5rem; break-inside: avoid; }
+      .entry ul { margin-top: 0.15rem; }
+      .entry li { margin-bottom: 0.05rem; }
+      .entry-when, .entry-meta, .contact, .updated { font-size: 9pt; }
+      .contact a { border-bottom: none; }
+    }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "url": "https://briacsck.github.io/briac-lp/cv.html",
+    "dateModified": "2026-10-18",
+    "mainEntity": {
+      "@type": "Person",
+      "@id": "https://briacsck.github.io/briac-lp/#person",
+      "name": "Briac Sockalingum",
+      "url": "https://briacsck.github.io/briac-lp/",
+      "jobTitle": "Country Launcher, Europe",
+      "worksFor": { "@type": "Organization", "name": "Corgi" },
+      "sameAs": [
+        "https://github.com/briacSck",
+        "https://www.linkedin.com/in/briac-sockalingum-student-sciences-politiques-blockchain-technology-economics-/",
+        "https://x.com/Briac_S",
+        "https://orcid.org/0009-0001-5868-229X"
+      ]
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <header>
+    <nav class="container" aria-label="Primary navigation">
+      <a href="./" class="wordmark">Briac Sockalingum</a>
+      <div class="nav-links">
+        <a href="index.html#research" class="nav-link optional">Research</a>
+        <a href="index.html#projects" class="nav-link optional">Projects</a>
+        <a href="index.html#notes"    class="nav-link optional">Notes</a>
+        <a href="cv.html" class="nav-link" aria-current="page">CV</a>
+        <button id="theme-toggle" aria-label="Toggle color theme">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"/>
+            <line x1="12" y1="1"  x2="12" y2="3"/>
+            <line x1="12" y1="21" x2="12" y2="23"/>
+            <line x1="4.22" y1="4.22"  x2="5.64" y2="5.64"/>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+            <line x1="1"  y1="12" x2="3"  y2="12"/>
+            <line x1="21" y1="12" x2="23" y2="12"/>
+            <line x1="4.22" y1="19.78" x2="5.64"  y2="18.36"/>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+          </svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+
+    <h1>Briac Sockalingum</h1>
+    <p class="updated">Last updated October 2026<span class="no-print"> · <a href="cv.pdf" download>Download PDF</a></span></p>
+    <p class="contact">
+      London · Paris ·
+      <a href="mailto:briac@berkeley.edu">briac@berkeley.edu</a> ·
+      <a href="https://briacsck.github.io/briac-lp/">briacsck.github.io/briac-lp</a> ·
+      <a href="https://github.com/briacSck">github.com/briacSck</a> ·
+      <a href="https://www.linkedin.com/in/briac-sockalingum-student-sciences-politiques-blockchain-technology-economics-/">LinkedIn</a> ·
+      <a href="https://orcid.org/0009-0001-5868-229X">ORCID</a>
+    </p>
+
+    <section aria-labelledby="h-summary">
+      <h2 id="h-summary">Summary</h2>
+      <p class="summary">
+        Economist and builder. Country Launcher, Europe at Corgi (YC S24) in London, and co-founder of YIELD,
+        a cash-management product for French SMEs sold through their accountants. My research program, the
+        microeconomics of artificial agents, uses AI agents whose internal mechanisms are observable to test
+        what structural economic models actually recover. Previously pre-doctoral research at IMT Business School
+        and Oxford Saïd, and digital-transformation consulting for financial services at Wavestone.
+      </p>
+    </section>
+
+    <section aria-labelledby="h-experience">
+      <h2 id="h-experience">Experience</h2>
+
+      <div class="entry">
+        <div class="entry-head">
+          <span class="entry-title">Country Launcher, Europe <span class="org">· Corgi (YC S24)</span></span>
+          <span class="entry-when">Sep 2026 – present · London</span>
+        </div>
+        <ul>
+          <li>Workstreams for Corgi's European expansion.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <span class="entry-title">Co-founder <span class="org">· YIELD</span></span>
+          <span class="entry-when">Feb 2026 – present · Paris &amp; remote</span>
+        </div>
+        <ul>
+          <li>Cash-management platform for French SMEs: connects bank and accounting data, forecasts cash flow to
+            compute a safe-to-invest surplus, and sweeps it into a regulated money-market fund with weekly one-click approval.</li>
+          <li>Distribution through chartered accountants, who earn a recurring revenue stream and act as supervisor and
+            trust anchor; negotiated the partnership and technical integration with Pennylane.</li>
+          <li>First paying client in 2026. Canopy Fellow at Founders Inc.
+            · <a href="https://www.yield-ai.org/">yield-ai.org</a></li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <span class="entry-title">AI Training Expert, contractor <span class="org">· Mercor</span></span>
+          <span class="entry-when">May 2026 – Aug 2026 · Remote</span>
+        </div>
+        <ul>
+          <li>Economics, business and technology domain expertise for training and evaluating models for frontier AI labs (RLHF).</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <span class="entry-title">Analyst, Digital Transformation, Financial Services <span class="org">· Wavestone</span></span>
+          <span class="entry-when">Jan 2025 – Jun 2025 · Paris</span>
+        </div>
+        <ul>
+          <li>Advised major banking and insurance clients, including two global top insurers, on technology and regulatory
+            change; contributed to large programs in event-driven architecture and IT process automation.</li>
+          <li>Coordinated operations and IT for the run of an insurer's information system serving about 4.7M clients;
+            stood in for the mission lead on client-facing work.</li>
+          <li>Led AI and blockchain workstreams on internal projects. Wavestone's first analyst in France hired without a
+            master's degree, full-time on a permanent contract at 19.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <span class="entry-title">Co-founder &amp; COO <span class="org">· Compas'Sup</span></span>
+          <span class="entry-when">Nov 2023 – 2025 · Berkeley &amp; Paris</span>
+        </div>
+        <ul>
+          <li>AI-native EdTech, from a free Parcoursup matching app (7k users, 12M social views) to software automating
+            university administrative workflows; supported by the Sciences Po incubator and STATION F.</li>
+          <li>Ran product, sales and operations end to end: incorporation, payroll, intern hiring, a BPI France innovation
+            grant, and commercial contracts with leading French higher-education institutions.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section aria-labelledby="h-research">
+      <h2 id="h-research">Research</h2>
+
+      <div class="entry">
+        <div class="entry-head">
+          <span class="entry-title">Do Structural Models Recover Mechanisms? Evidence from Neural Agents with Observable Internals</span>
+          <span class="entry-when">Working paper · 2026</span>
+        </div>
+        <p>Paper #1 of the <em>Microeconomics of Artificial Agents</em> program. In solved dynamic discrete choice
+          environments, causal audits of an agent's internal mechanisms predict ex ante when structural counterfactuals
+          fail. · <a href="https://github.com/briacSck/structural-interp">Repository</a></p>
+        <p class="entry-meta">Next in the program: <em>Endogenous Attention and the Hierarchy of Invariance</em>;
+          <em>Collusion Circuits</em>.</p>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <span class="entry-title">When to Clean the Machine: A Rust Model of Codebase Rationalization in AI-Native Startups</span>
+          <span class="entry-when">Working paper · 2026</span>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <span class="entry-title">The Jevons Paradox in LLMs: Do Efficiency Gains Offset Token Generation Growth?</span>
+          <span class="entry-when">Working paper · 2026</span>
+        </div>
+        <p class="entry-meta">With Pierre Noro (Sciences Po) and Alan Seroul (ENS Paris-Saclay).</p>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <span class="entry-title">Cryptocurrency Adoption and Payment Systems in Developing Economies</span>
+          <span class="entry-when">Course paper · 2024</span>
+        </div>
+        <p class="entry-meta">With Thomas Noel (Paris School of Economics). UC Berkeley graduate seminar in IT economics.
+          · <a href="https://github.com/briacSck/crypto-producer-theory">Repository</a></p>
+      </div>
+    </section>
+
+    <section aria-labelledby="h-ra">
+      <h2 id="h-ra">Research positions</h2>
+
+      <div class="entry">
+        <div class="entry-head">
+          <span class="entry-title">Pre-doctoral Research Fellow <span class="org">· Oxford Saïd Business School</span></span>
+          <span class="entry-when">Mar 2026 – Apr 2026 · remote</span>
+        </div>
+        <ul>
+          <li>With Professor Kejia Hu: research pipelines auditing quantitative methodology in management journals
+            (missing-data reporting and treatment); Monte Carlo simulations, missing-data diagnostics and LLM-based
+            methodology extraction.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <span class="entry-title">Pre-doctoral Economics Researcher <span class="org">· IMT Business School</span></span>
+          <span class="entry-when">Oct 2025 – Mar 2026 · Paris</span>
+        </div>
+        <ul>
+          <li>With Professor Maximilian Schäfer: impact of Google's AI Overviews on web traffic (staggered
+            difference-in-differences, Callaway–Sant'Anna), and a general equilibrium model of data centers' effect on
+            local economies, linked to a European Commission project.</li>
+          <li>Owned the econometric work: data construction, estimation, robustness, and Wayback Machine scrapers for a
+            robots.txt governance analysis.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <span class="entry-title">Undergraduate Research Assistant <span class="org">· UC Berkeley, Department of History</span></span>
+          <span class="entry-when">Berkeley</span>
+        </div>
+        <ul>
+          <li>For Professor Brian DeLay: archival research on French diplomatic exchanges about the United States on the
+            arms trade.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section aria-labelledby="h-education">
+      <h2 id="h-education">Education</h2>
+
+      <div class="entry">
+        <div class="entry-head">
+          <span class="entry-title">BA, Political Economy (Technology concentration) <span class="org">· University of California, Berkeley</span></span>
+          <span class="entry-when">2021 – 2024</span>
+        </div>
+        <p class="entry-meta">GPA 3.8/4.0. Econometrics, IT Economics &amp; Strategy, Energy Systems &amp; Economics, Statistics.
+          Simone Sciobereti Scholarship (International House).</p>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <span class="entry-title">BA, Economics &amp; Sociology, minor in International Relations <span class="org">· Sciences Po</span></span>
+          <span class="entry-when">2021 – 2024</span>
+        </div>
+        <p class="entry-meta">GPA 14/20. AI in Public Policy, Quantitative &amp; Qualitative Research Methods. Research
+          Certificate in Gender Studies.</p>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <span class="entry-title">Licence, Law (online) <span class="org">· Université Paris-Panthéon-Assas</span></span>
+          <span class="entry-when">2025 – 2026</span>
+        </div>
+        <p class="entry-meta">European, Corporate, Contract, Tax, Labor and International Law.</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="h-projects">
+      <h2 id="h-projects">Projects &amp; leadership</h2>
+
+      <div class="entry">
+        <div class="entry-head">
+          <span class="entry-title">Co-organizer <span class="org">· Sciences Po AI Hackathon</span></span>
+          <span class="entry-when">Mar 2026 · Paris</span>
+        </div>
+        <ul>
+          <li>First AI hackathon at Sciences Po: about 150 students and 80 hackers, 66% women and 70%+ non-technical, building
+            GovTech and ImpactTech prototypes in 24 hours; partners included Anthropic, Accenture, Lovable, Kima Ventures,
+            Dust and Gamma.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <span class="entry-title">YIELD (hackathon) <span class="org">· ETHGlobal</span></span>
+          <span class="entry-when">2024 – 2025</span>
+        </div>
+        <ul>
+          <li>Prize-winning builds at ETHGlobal San Francisco 2024 and Cannes 2025: AI agents optimizing cross-chain
+            lending yields for users in emerging economies. Earlier: Socrates' Protocol, ETHGlobal Paris 2023.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <span class="entry-title">Go-to-market, pro bono <span class="org">· Playlab AI, UC Berkeley Changemakers</span></span>
+          <span class="entry-when">Oct 2024 – Dec 2024</span>
+        </div>
+        <ul>
+          <li>Rolled out AI education tools across California Community Colleges; built and deployed chatbots for
+            Californian town halls and trained faculty.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section aria-labelledby="h-skills">
+      <h2 id="h-skills">Skills &amp; service</h2>
+      <ul class="lines">
+        <li><span class="label">Methods:</span> causal inference (staggered DiD, event studies), structural estimation
+          (dynamic discrete choice), mechanistic interpretability, Monte Carlo simulation.</li>
+        <li><span class="label">Code:</span> Python (pandas, NumPy, SciPy, scikit-learn, PyTorch), R, Stata, SQL, LaTeX,
+          TypeScript; AI agents (MCP, RAG).</li>
+        <li><span class="label">Languages:</span> French and English (bilingual), Spanish (limited working proficiency).</li>
+        <li><span class="label">Service:</span> Reserve non-commissioned officer, French Gendarmerie nationale: law-enforcement
+          and judicial missions in Champagne, deployments in northern France.</li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer>
+    <p class="container">Briac Sockalingum · London · Paris · <a href="./">briacsck.github.io/briac-lp</a></p>
+  </footer>
+
+  <script>
+    document.getElementById('theme-toggle').addEventListener('click', function() {
+      var next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', next);
+      try { localStorage.setItem('theme', next); } catch(e) {}
+    });
+  </script>
+</body>
+</html>
