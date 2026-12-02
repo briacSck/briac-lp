@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>CV · Briac Sockalingum</title>
-  <meta name="description" content="CV of Briac Sockalingum: economist and builder. Country Launcher, Europe at Corgi (YC S24), co-founder of YIELD, research on the microeconomics of artificial agents. UC Berkeley, Sciences Po.">
+  <meta name="description" content="CV of Briac Sockalingum: operator and economist. Leads European expansion at Corgi (YC S24), co-founder and CEO of YIELD, research on the microeconomics of artificial agents. UC Berkeley, Sciences Po.">
   <link rel="canonical" href="https://briacsck.github.io/briac-lp/cv.html">
 
   <link rel="preconnect" href="https://api.fontshare.com">
@@ -142,7 +142,7 @@
     }
 
     /* ─── Print (A4, used to build cv.pdf) ───────────────── */
-    @page { size: A4; margin: 14mm 17mm; }
+    @page { size: A4; margin: 12mm 16mm; }
     @media print {
       :root, [data-theme="dark"], [data-theme="light"] {
         --color-bg: #ffffff;
@@ -152,14 +152,14 @@
         --color-divider: #cfcdc8;
         --color-accent: #1f3c6e;
       }
-      html { font-size: 10pt; line-height: 1.33; }
+      html { font-size: 9.6pt; line-height: 1.3; }
       header, footer, .no-print { display: none !important; }
       main { padding: 0; }
       .container { max-width: none; padding: 0; }
       h1 { font-size: 22pt; }
-      section { margin-top: 0.9rem; }
-      h2 { font-size: 12.5pt; margin-bottom: 0.5rem; break-after: avoid; }
-      .entry { margin-bottom: 0.5rem; break-inside: avoid; }
+      section { margin-top: 0.75rem; }
+      h2 { font-size: 12pt; margin-bottom: 0.4rem; break-after: avoid; }
+      .entry { margin-bottom: 0.4rem; break-inside: avoid; }
       .entry ul { margin-top: 0.15rem; }
       .entry li { margin-bottom: 0.05rem; }
       .entry-when, .entry-meta, .contact, .updated { font-size: 9pt; }
@@ -172,13 +172,13 @@
     "@context": "https://schema.org",
     "@type": "ProfilePage",
     "url": "https://briacsck.github.io/briac-lp/cv.html",
-    "dateModified": "2026-10-18",
+    "dateModified": "2026-12-02",
     "mainEntity": {
       "@type": "Person",
       "@id": "https://briacsck.github.io/briac-lp/#person",
       "name": "Briac Sockalingum",
       "url": "https://briacsck.github.io/briac-lp/",
-      "jobTitle": "Country Launcher, Europe",
+      "jobTitle": "Lead, European Expansion",
       "worksFor": { "@type": "Organization", "name": "Corgi" },
       "sameAs": [
         "https://github.com/briacSck",
@@ -223,7 +223,7 @@
   <main class="container">
 
     <h1>Briac Sockalingum</h1>
-    <p class="updated">Last updated October 2026<span class="no-print"> · <a href="cv.pdf" download>Download PDF</a></span></p>
+    <p class="updated">Last updated December 2026<span class="no-print"> · <a href="cv.pdf" download>Download PDF</a></span></p>
     <p class="contact">
       London · Paris ·
       <a href="mailto:briac@berkeley.edu">briac@berkeley.edu</a> ·
@@ -236,12 +236,28 @@
     <section aria-labelledby="h-summary">
       <h2 id="h-summary">Summary</h2>
       <p class="summary">
-        Economist and builder. Country Launcher, Europe at Corgi (YC S24) in London, and co-founder of YIELD,
-        a cash-management product for French SMEs sold through their accountants. My research program, the
-        microeconomics of artificial agents, uses AI agents whose internal mechanisms are observable to test
-        what structural economic models actually recover. Previously pre-doctoral research at IMT Business School
-        and Oxford Saïd, and digital-transformation consulting for financial services at Wavestone.
+        Operator and economist. I lead the European expansion of Corgi (YC S24) from London, and co-founded YIELD,
+        an AI-native operating partner for SMEs that signed its first paying client in 2026. Before that I helped
+        launch a consumer edtech app from 0 to 1 at Compas'Sup and advised banks and insurers at Wavestone. I combine
+        market-entry planning and hands-on execution with causal inference and structural modelling. My research
+        program, the microeconomics of artificial agents, uses AI agents whose internal mechanisms are observable to
+        test what structural economic models actually recover, building on pre-doctoral research at IMT Business
+        School and Oxford Saïd.
       </p>
+    </section>
+
+    <section aria-labelledby="h-skills">
+      <h2 id="h-skills">Key skills</h2>
+      <ul class="lines">
+        <li><span class="label">Strategy &amp; operations:</span> market entry, go-to-market, market sizing, scenario
+          modelling, unit economics, negotiation, product management.</li>
+        <li><span class="label">Research methods:</span> causal inference (staggered DiD, event studies), structural
+          estimation (dynamic discrete choice), mechanistic interpretability, Monte Carlo simulation.</li>
+        <li><span class="label">Code &amp; tools:</span> Python (pandas, NumPy, SciPy, scikit-learn, PyTorch), R, Stata,
+          SQL, Power BI, Git, LaTeX, TypeScript; AI agents (MCP, RAG).</li>
+        <li><span class="label">Languages:</span> French and English (bilingual), Spanish (limited working proficiency),
+          basic Arabic and Mandarin.</li>
+      </ul>
     </section>
 
     <section aria-labelledby="h-experience">
@@ -249,26 +265,37 @@
 
       <div class="entry">
         <div class="entry-head">
-          <span class="entry-title">Country Launcher, Europe <span class="org">· Corgi (YC S24)</span></span>
+          <span class="entry-title">Lead, European Expansion <span class="org">· Corgi (YC S24)</span></span>
           <span class="entry-when">Sep 2026 – present · London</span>
         </div>
         <ul>
-          <li>Workstreams for Corgi's European expansion.</li>
+          <li>Hired as Country Launcher for France, then put in charge of operations across Europe (EU and UK).</li>
+          <li>Lead market-entry planning, regulatory work with counsel, and entity and operations set-up, including
+            multi-year financial projections and scenario analysis.</li>
+          <li>Built multi-market funnel and budget models comparing resourcing scenarios, and an elasticity-based
+            channel-segmentation model.</li>
+          <li>Building the European go-to-market from scratch across broker, fintech and ecosystem partners; directed the
+            product-flow specs adapting the first market's structure for a second.</li>
+          <li>Product-manage the European platform workstream (quote, bind, policy administration, claims); shipped a
+            hosted MCP server sandbox for AI-agent insurance quotes.</li>
         </ul>
       </div>
 
       <div class="entry">
         <div class="entry-head">
-          <span class="entry-title">Co-founder <span class="org">· YIELD</span></span>
-          <span class="entry-when">Feb 2026 – present · Paris &amp; remote</span>
+          <span class="entry-title">Co-founder &amp; CEO <span class="org">· YIELD</span></span>
+          <span class="entry-when">Feb 2026 – present · Paris &amp; London</span>
         </div>
         <ul>
-          <li>Cash-management platform for French SMEs: connects bank and accounting data, forecasts cash flow to
-            compute a safe-to-invest surplus, and sweeps it into a regulated money-market fund with weekly one-click approval.</li>
+          <li>AI-native operating partner for real-economy SMEs. The first product, cash management, connects bank and
+            accounting data, forecasts cash flow to compute a safe-to-invest surplus, and sweeps it into a regulated
+            money-market fund with weekly one-click approval.</li>
+          <li>First paying client signed August 2026 (a law firm): the product identified €32k of idle cash and the
+            client placed €10k on day one.</li>
           <li>Distribution through chartered accountants, who earn a recurring revenue stream and act as supervisor and
-            trust anchor; negotiated the partnership and technical integration with Pennylane.</li>
-          <li>First paying client in 2026. Canopy Fellow at Founders Inc.
-            · <a href="https://www.yield-ai.org/">yield-ai.org</a></li>
+            trust anchor; negotiated the partnership and technical integration with Pennylane. Co-developed the pricing,
+            CAC/LTV and break-even scenarios.</li>
+          <li>Canopy Fellow at Founders Inc. · <a href="https://www.yield-ai.org/">yield-ai.org</a></li>
         </ul>
       </div>
 
@@ -300,13 +327,15 @@
       <div class="entry">
         <div class="entry-head">
           <span class="entry-title">Co-founder &amp; COO <span class="org">· Compas'Sup</span></span>
-          <span class="entry-when">Nov 2023 – 2025 · Berkeley &amp; Paris</span>
+          <span class="entry-when">Nov 2023 – Oct 2026 · Berkeley &amp; Paris</span>
         </div>
         <ul>
-          <li>AI-native EdTech, from a free Parcoursup matching app (7k users, 12M social views) to software automating
-            university administrative workflows; supported by the Sciences Po incubator and STATION F.</li>
-          <li>Ran product, sales and operations end to end: incorporation, payroll, intern hiring, a BPI France innovation
-            grant, and commercial contracts with leading French higher-education institutions.</li>
+          <li>Helped launch a consumer edtech app from 0 to 1: a free Parcoursup matching app that reached 7k users in 3 months
+            and 12M social views, then pivoted to software automating university administrative workflows; supported
+            by the Sciences Po incubator and STATION F.</li>
+          <li>Worked across product, sales and operations, helping develop priced lead-generation offers for schools;
+            ran incorporation, payroll, intern hiring, a BPI France innovation grant, and commercial contracts with leading French
+            higher-education institutions.</li>
         </ul>
       </div>
     </section>
@@ -412,18 +441,10 @@
         <p class="entry-meta">GPA 14/20. AI in Public Policy, Quantitative &amp; Qualitative Research Methods. Research
           Certificate in Gender Studies.</p>
       </div>
-
-      <div class="entry">
-        <div class="entry-head">
-          <span class="entry-title">Licence, Law (online) <span class="org">· Université Paris-Panthéon-Assas</span></span>
-          <span class="entry-when">2025 – 2026</span>
-        </div>
-        <p class="entry-meta">European, Corporate, Contract, Tax, Labor and International Law.</p>
-      </div>
     </section>
 
     <section aria-labelledby="h-projects">
-      <h2 id="h-projects">Projects &amp; leadership</h2>
+      <h2 id="h-projects">Projects, leadership &amp; service</h2>
 
       <div class="entry">
         <div class="entry-head">
@@ -433,7 +454,7 @@
         <ul>
           <li>First AI hackathon at Sciences Po: about 150 students and 80 hackers, 66% women and 70%+ non-technical, building
             GovTech and ImpactTech prototypes in 24 hours; partners included Anthropic, Accenture, Lovable, Kima Ventures,
-            Dust and Gamma.</li>
+            Dust and Gamma; 92% of participants wanted to keep building.</li>
         </ul>
       </div>
 
@@ -458,19 +479,14 @@
             Californian town halls and trained faculty.</li>
         </ul>
       </div>
-    </section>
-
-    <section aria-labelledby="h-skills">
-      <h2 id="h-skills">Skills &amp; service</h2>
-      <ul class="lines">
-        <li><span class="label">Methods:</span> causal inference (staggered DiD, event studies), structural estimation
-          (dynamic discrete choice), mechanistic interpretability, Monte Carlo simulation.</li>
-        <li><span class="label">Code:</span> Python (pandas, NumPy, SciPy, scikit-learn, PyTorch), R, Stata, SQL, LaTeX,
-          TypeScript; AI agents (MCP, RAG).</li>
-        <li><span class="label">Languages:</span> French and English (bilingual), Spanish (limited working proficiency).</li>
-        <li><span class="label">Service:</span> Reserve non-commissioned officer, French Gendarmerie nationale: law-enforcement
-          and judicial missions in Champagne, deployments in northern France.</li>
-      </ul>
+      <div class="entry">
+        <div class="entry-head">
+          <span class="entry-title">Reserve non-commissioned officer <span class="org">· French Gendarmerie nationale</span></span>
+        </div>
+        <ul>
+          <li>Law-enforcement and judicial missions in Champagne; deployments in northern France.</li>
+        </ul>
+      </div>
     </section>
 
   </main>
